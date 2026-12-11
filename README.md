@@ -36,6 +36,12 @@ Site: [anevadigital.gr](https://anevadigital.gr)
 
 **Status.** Closed beta with three businesses.
 
+![Apothaika: sign-in screen](images/apothaika-login.jpg)
+
+![Home screen: what is overdue, what is due next and what you owe to each supplier](images/apothaika-home.jpg)
+
+*Demo data: the businesses, invoices and figures are made up.*
+
 Site: [apothaika.gr](https://apothaika.gr)
 
 ## How I work
