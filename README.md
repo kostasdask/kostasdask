@@ -18,13 +18,12 @@ I design websites and apps that feel premium and stay fast on every phone: motio
 
 ![The Aneva home page: a live 3D logo in a field of stars](images/aneva-home.jpg)
 
-![Text that turns into dust as you scroll](images/aneva-manifesto.jpg)
-
-![The menu: a ring of client sites turning in 3D](images/aneva-menu.jpg)
-
-![Click "Work" and the ring becomes a tunnel you fly through](images/aneva-tunnel-3.jpg)
-
-![Our work, as cards in 3D space](images/aneva-works.jpg)
+<p>
+  <img src="images/aneva-menu.jpg" width="49%" alt="The menu: a ring of client sites turning in 3D">
+  <img src="images/aneva-tunnel-3.jpg" width="49%" alt="Click Work and the ring becomes a tunnel you fly through">
+  <img src="images/aneva-manifesto.jpg" width="49%" alt="Text that turns into dust as you scroll">
+  <img src="images/aneva-works.jpg" width="49%" alt="Our work, as cards in 3D space">
+</p>
 
 Site: [anevadigital.gr](https://anevadigital.gr)
 
