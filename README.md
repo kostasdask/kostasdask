@@ -9,7 +9,3 @@ A web design studio for businesses. We build premium websites with live 3D and m
 <a href="https://apothaika.gr"><img src="design/card-apothaika.png" alt="Apothaika. Co-founder, design lead. One photo of an invoice, filed and sorted. apothaika.gr. Demo data on screen."></a>
 
 A web app for small businesses. Take one photo of a supplier invoice and it's read, filed and sorted: what you owe, to whom and by when.
-
-<br>
-
-<p align="center"><a href="https://anevadigital.gr"><img src="design/button-talk.png" width="220" alt="Let's talk"></a></p>
