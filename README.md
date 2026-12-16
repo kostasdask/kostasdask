@@ -12,4 +12,4 @@ A web app for small businesses. Take one photo of a supplier invoice and it's re
 
 <br>
 
-<p align="center"><a href="https://www.linkedin.com/in/kostas-daskalou-a38810456/"><picture><source media="(prefers-color-scheme: dark)" srcset="design/linkedin-dark.png"><img src="design/linkedin-light.png" alt="LinkedIn" width="190"></picture></a></p>
+<p align="center"><a href="https://www.linkedin.com/in/kostasdaskalou/"><picture><source media="(prefers-color-scheme: dark)" srcset="design/linkedin-dark.png"><img src="design/linkedin-light.png" alt="LinkedIn" width="190"></picture></a></p>
